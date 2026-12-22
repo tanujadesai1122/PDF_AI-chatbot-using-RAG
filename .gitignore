@@ -1,0 +1,17 @@
+# API keys and environment variables
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Uploaded documents and generated data
+uploads/
+data/
+vector_store/
+chat_history/
+
+# Secrets
+*.key

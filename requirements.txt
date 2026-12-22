@@ -1,0 +1,8 @@
+
+streamlit
+google-genai
+python-dotenv
+pymupdf
+python-docx
+numpy
+faiss-cpuk

@@ -1,0 +1,178 @@
+
+/* Main application */
+.stApp {
+    background-color: #171717;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Main content area */
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #202123;
+    border-right: 1px solid #333333;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #ffffff;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #ffffff !important;
+}
+
+/* Paragraphs and labels */
+p, label, span {
+    color: #e5e5e5;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #343541;
+    color: white;
+    border: 1px solid #555555;
+    border-radius: 10px;
+    padding: 10px 18px;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #50515e;
+    border-color: #8b8bff;
+    color: white;
+}
+
+/* Text input */
+.stTextInput input,
+.stTextArea textarea {
+    background-color: #252525;
+    color: white;
+    border: 1px solid #555555;
+    border-radius: 10px;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background-color: #252525;
+    border: 1px dashed #666666;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* Chat messages */
+[data-testid="stChatMessage"] {
+    background-color: #242424;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+/* Chat input */
+[data-testid="stChatInput"] {
+    background-color: #252525;
+    border-radius: 14px;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab"] {
+    color: #dddddd;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #a5a5ff !important;
+}
+
+/* Divider */
+hr {
+    border-color: #444444;
+}
+
+/* Success messages */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Fix text visibility in input fields */
+.stTextInput input,
+.stTextArea textarea,
+.stChatInput textarea {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+    border: 1px solid #cccccc !important;
+}
+
+/* Placeholder text */
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder,
+.stChatInput textarea::placeholder {
+    color: #777777 !important;
+    -webkit-text-fill-color: #777777 !important;
+    opacity: 1 !important;
+}
+
+/* Labels */
+.stTextInput label,
+.stTextArea label {
+    color: #ffffff !important;
+}
+
+/* Typed chat question */
+[data-testid="stChatInput"] textarea {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+}
+/* Fix chatbot response text visibility */
+[data-testid="stChatMessage"] {
+    color: #f5f5f5 !important;
+}
+
+/* Main response paragraphs */
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] div,
+[data-testid="stChatMessage"] li,
+[data-testid="stChatMessage"] ul,
+[data-testid="stChatMessage"] ol {
+    color: #f5f5f5 !important;
+    opacity: 1 !important;
+}
+
+/* Response headings */
+[data-testid="stChatMessage"] h1,
+[data-testid="stChatMessage"] h2,
+[data-testid="stChatMessage"] h3,
+[data-testid="stChatMessage"] h4 {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Bold and italic text */
+[data-testid="stChatMessage"] strong,
+[data-testid="stChatMessage"] b,
+[data-testid="stChatMessage"] em {
+    color: #ffffff !important;
+}
+
+/* Source and reference text */
+[data-testid="stChatMessage"] code {
+    color: #333333 !important;
+    background-color: #eeeeee !important;
+    border-radius: 5px;
+    padding: 3px 6px;
+}
+
+/* Improve readability */
+[data-testid="stChatMessage"] {
+    line-height: 1.8 !important;
+}
